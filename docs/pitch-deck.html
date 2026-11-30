@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Whisper Healthcare: Pitch Deck</title>
+<style>
+  @page { size: 13.333in 7.5in; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Arial, sans-serif; color: #17262b; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.55in 0.75in 0.5in; position: relative; page-break-after: always; break-after: page; overflow: hidden; background: #fff; }
+  .slide:last-child { page-break-after: auto; break-after: auto; }
+  .kicker { font-size: 13pt; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #0d7a6f; margin: 0 0 6pt; }
+  h1 { font-size: 30pt; line-height: 1.15; margin: 0 0 16pt; color: #0b3b3c; }
+  h2 { font-size: 15pt; margin: 0 0 6pt; color: #0b3b3c; }
+  p, li { font-size: 13.5pt; line-height: 1.4; }
+  p { margin: 0 0 8pt; }
+  ul { margin: 0; padding-left: 18pt; }
+  li { margin: 0 0 6pt; }
+  b { color: #0b3b3c; }
+  .foot { position: absolute; left: 0.75in; right: 0.75in; bottom: 0.25in; font-size: 9.5pt; color: #6b7c80; display: flex; justify-content: space-between; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 28pt; }
+  .cols3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18pt; }
+  .box { border: 1.5pt solid #d6e6e3; border-radius: 10pt; padding: 12pt 14pt; background: #f5faf9; }
+  .box p, .box li { font-size: 12.5pt; }
+  .quote { font-size: 15pt; font-style: italic; border-left: 4pt solid #0d7a6f; padding: 6pt 0 6pt 14pt; margin: 0 0 14pt; color: #0b3b3c; }
+  .small { font-size: 10.5pt; color: #4d5f63; }
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14pt; margin-top: 6pt; }
+  .step { border-top: 4pt solid #0d7a6f; background: #f5faf9; padding: 10pt 12pt; border-radius: 0 0 8pt 8pt; }
+  .step .n { font-size: 11pt; font-weight: 700; color: #0d7a6f; }
+  .step p { font-size: 12pt; margin: 4pt 0 0; }
+  .stat { font-size: 26pt; font-weight: 700; color: #0d7a6f; line-height: 1.1; }
+  table { border-collapse: collapse; width: 100%; font-size: 10.6pt; line-height: 1.3; }
+  th { text-align: left; background: #0b3b3c; color: #fff; padding: 6pt 7pt; font-weight: 600; }
+  td { padding: 4.5pt 7pt; border-bottom: 1pt solid #d6e6e3; vertical-align: top; }
+  tr:nth-child(even) td { background: #f5faf9; }
+  .title-slide { background: #0b3b3c; color: #fff; display: flex; flex-direction: column; justify-content: center; }
+  .title-slide h1 { color: #fff; font-size: 48pt; margin-bottom: 10pt; }
+  .title-slide .sub { font-size: 22pt; color: #bfe6df; margin: 0 0 28pt; max-width: 10in; }
+  .title-slide p { color: #e3f2ef; font-size: 15pt; }
+  .title-slide .foot { color: #9cc7c0; }
+  .phase { border-left: 4pt solid #0d7a6f; padding: 2pt 0 2pt 12pt; margin-bottom: 10pt; }
+  .phase h2 { font-size: 13.5pt; margin-bottom: 3pt; }
+  .phase p, .phase li { font-size: 11.8pt; margin-bottom: 3pt; }
+</style>
+</head>
+<body>
+
+<!-- 1. Title -->
+<section class="slide title-slide">
+  <h1>Whisper Healthcare</h1>
+  <p class="sub">Book and verify a doctor's appointment in India by speaking in your own language.</p>
+  <p>A voice-first web and mobile app (installable on any phone) for 10 Indian languages plus Indian English, including mixed speech such as Hinglish.</p>
+  <p>Status: working prototype, with end-to-end booking, confirmation, sharing and verification.</p>
+  <div class="foot"><span>Pitch deck</span><span>November 2026</span></div>
+</section>
+
+<!-- 2. Problem -->
+<section class="slide">
+  <p class="kicker">The problem</p>
+  <h1>Booking a doctor in India still assumes you read English and can type</h1>
+  <div class="cols">
+    <div>
+      <ul>
+        <li>Hospital apps and booking portals are mostly <b>English-only forms</b>. Only about <b>1 in 10 Indians speaks English</b> (Census 2011).</li>
+        <li>So patients <b>phone busy reception lines</b>, <b>queue in person</b> for a token, or wait for a younger relative to book for them.</li>
+        <li>Mistakes are expensive. A wrong doctor, the wrong branch of a hospital chain, or a slot that was already taken means <b>a wasted trip</b>, often across a city and with a day's wages lost.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="box">
+        <h2>Who is hit hardest</h2>
+        <ul>
+          <li>Elderly patients and people with poor eyesight</li>
+          <li>People in smaller towns and semi-urban areas</li>
+          <li>People who read little, or read only their own script</li>
+          <li>Family members booking on behalf of parents</li>
+        </ul>
+      </div>
+      <div class="box" style="margin-top:12pt">
+        <h2>Hospitals pay too</h2>
+        <p>Reception desks are tied up on the phone, booking errors cause disputes at the counter, and missed appointments leave slots empty.</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Whisper Healthcare</span><span>2</span></div>
+</section>
+
+<!-- 3. Solution -->
+<section class="slide">
+  <p class="kicker">The solution</p>
+  <h1>Say it the way you would say it to a person</h1>
+  <p class="quote">"Mujhe kal subah City Hospital mein Dr. Sharma ke saath appointment chahiye."<br><span class="small" style="font-style:normal">(Hindi: "I need an appointment with Dr. Sharma at City Hospital tomorrow morning.")</span></p>
+  <div class="steps">
+    <div class="step"><span class="n">1. SPEAK</span><p>Tap one big microphone button, or say "Namaste" / "Hello doctor" to start hands-free. No menus and no typing.</p></div>
+    <div class="step"><span class="n">2. UNDERSTAND</span><p>The app turns the speech into structured English: hospital, doctor or specialty, date and time. It works in 11 languages, including code-mixed speech.</p></div>
+    <div class="step"><span class="n">3. CHECK</span><p>It checks the doctor's live schedule. If the slot is free, it reads the details back. If not, it offers the 2 nearest free slots.</p></div>
+    <div class="step"><span class="n">4. CONFIRM</span><p>The patient says "Confirm" or "haan" and gets a booking ID and token number, which they can replay or share by WhatsApp or SMS.</p></div>
+  </div>
+  <div class="cols" style="margin-top:16pt">
+    <div class="box"><h2>Two layers of feedback</h2><p>Every reply is spoken in the patient's language and also shown as a large, high-contrast <b>English card</b>, so reception staff and family can read it at a glance.</p></div>
+    <div class="box"><h2>Verification for reception</h2><p>A reception desk enters the booking ID on a verification page, which re-checks it live against the hospital's system. A mistyped ID is caught at once by its check character.</p></div>
+  </div>
+  <div class="foot"><span>Whisper Healthcare</span><span>3</span></div>
+</section>
+
+<!-- 4. Real-world speech + main risk -->
+<section class="slide">
+  <p class="kicker">Built for real-world speech</p>
+  <h1>Noisy rooms, accents, mixed languages and the risk of false confirmations</h1>
+  <div class="cols">
+    <div>
+      <ul>
+        <li><b>Background noise.</b> The app measures room noise and how confident the speech recogniser is. If it is unsure, it asks: <i>"I heard background noise, please repeat the doctor's name."</i></li>
+        <li><b>Accents and code-switching.</b> One matching layer covers all 10 Indian scripts plus sound-alike matching, so "Sharma" written in Devanagari, Bengali, Tamil or English letters reaches the same doctor. Hinglish and Tanglish need no language switch.</li>
+        <li><b>Ambiguity.</b> If there are two Dr. Roys or several branches, the app asks one short question. The patient can answer naturally: <i>"first one"</i>, <i>"Salt Lake branch"</i>, <i>"heart wale"</i>.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h2>Main risk: stale schedules and misheard names. Our rule is no false confirmations.</h2>
+      <ul>
+        <li>An offered slot is <b>held for 3 minutes</b> while the patient decides.</li>
+        <li>The final booking <b>re-checks the slot live</b> in the same step. If it was taken through another channel, the app says so and offers the nearest alternatives.</li>
+        <li><b>Spoken read-back is required:</b> the doctor, hospital, date and time are read out, and nothing is booked until the patient says "Confirm".</li>
+        <li>Names must match the hospital directory. <b>Short names (Sen, Roy, Das) must match exactly</b>, and a near miss triggers "Did you mean Dr. X?".</li>
+        <li>Replies are <b>fixed templates filled only with hospital-system data</b>. AI never writes the confirmation itself.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Whisper Healthcare</span><span>4</span></div>
+</section>
+
+<!-- 5. Who it is for -->
+<section class="slide">
+  <p class="kicker">Who it is for</p>
+  <h1>Hundreds of millions of Indians who would rather speak than type in English</h1>
+  <div class="cols">
+    <div>
+      <h2>Users</h2>
+      <ul>
+        <li><b>Patients</b> who are comfortable speaking their own language but not filling in English forms, especially older people and people outside big metros.</li>
+        <li><b>Family members</b> booking for parents or children. The app understands "for my father" and records the patient's details correctly.</li>
+        <li><b>Reception staff</b>, who verify a booking ID in seconds instead of searching registers.</li>
+      </ul>
+      <h2 style="margin-top:12pt">Customers (who pay)</h2>
+      <ul>
+        <li>Private hospital chains, single hospitals and diagnostic centres that want more bookings through digital channels and fewer reception calls.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="cols" style="gap:14pt">
+        <div class="box"><div class="stat">1.4 billion+</div><p>people in India, with 22 scheduled languages</p></div>
+        <div class="box"><div class="stat">~1 in 10</div><p>speak English (Census 2011)</p></div>
+        <div class="box"><div class="stat">~886 million</div><p>active internet users, most of whom use the internet in Indian languages (IAMAI &amp; Kantar, 2024)</p></div>
+        <div class="box"><div class="stat">70 crore+</div><p>ABHA digital health IDs created under India's Ayushman Bharat Digital Mission</p></div>
+      </div>
+      <p class="small" style="margin-top:10pt">Starting point: patients of private hospitals and diagnostic centres in 2 to 3 language regions. Reaching just 1% of India's internet users would mean about 9 million people.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Whisper Healthcare</span><span>5</span></div>
+</section>
+
+<!-- 6. What is built -->
+<section class="slide">
+  <p class="kicker">What works today</p>
+  <h1>A working prototype, from speech to verified booking</h1>
+  <div class="cols">
+    <div>
+      <ul>
+        <li><b>11 languages:</b> Hindi, Bengali, Tamil, Telugu, Marathi, Kannada, Gujarati, Malayalam, Punjabi, Odia and Indian English, including mixed-language speech.</li>
+        <li><b>Full flow:</b> speak, understand, check the live schedule, offer slots, confirm aloud, get a booking ID and token, replay, share by WhatsApp or SMS, and verify at reception.</li>
+        <li><b>Hands-free mode</b> with a wake phrase, plus automatic listening after each reply.</li>
+        <li><b>Works without AI:</b> a built-in offline language engine handles all 11 languages. AI translation is an optional extra layer.</li>
+      </ul>
+    </div>
+    <div>
+      <ul>
+        <li><b>Web app installable on phones</b> (a progressive web app) built with React and Next.js, plus a Node.js/Express API. Nothing has to be installed from an app store.</li>
+        <li><b>Demo data:</b> a directory of hospitals and diagnostic centres with fictional doctors and a simulated hospital scheduling system. There are no hospital partnerships yet.</li>
+        <li><b>27 automated tests</b>, including stale-slot, misheard-name and invented-doctor cases.</li>
+        <li><b>Built-in success metrics:</b> voice-only completion rate, median time to booking, and the share of bookings finished in under 60 seconds.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Whisper Healthcare</span><span>6</span></div>
+</section>
+
+<!-- 7. Dependencies -->
+<section class="slide">
+  <p class="kicker">What it depends on</p>
+  <h1 style="margin-bottom:10pt;font-size:25pt">Every outside service has a fallback, and booking never depends on AI</h1>
+  <table>
+    <tr><th style="width:19%">Service</th><th style="width:22%">What it does</th><th style="width:28%">If it gets costly</th><th style="width:31%">If it stops working</th></tr>
+    <tr><td><b>Browser speech recognition</b> (Web Speech API in Chrome and Edge)</td><td>Turns the patient's speech into text in 11 Indian locales</td><td>Free to us today. Production moves to Bhashini (Government of India, free) or a self-hosted open-source Indian speech model (AI4Bharat IndicConformer).</td><td>Patients can still type or tap the options and examples on screen. The same API contract accepts text from any speech engine.</td></tr>
+    <tr><td><b>Device voices</b> (browser speech synthesis)</td><td>Speaks replies in the patient's language</td><td>Free. Production can use open-source Indian text-to-speech (AI4Bharat) hosted on our own servers.</td><td>Every reply is also shown as text and as an English card. The app tells the user when no voice is available for their language.</td></tr>
+    <tr><td><b>Claude AI by Anthropic</b> (optional)</td><td>Translates free-form, code-mixed speech into structured English fields</td><td>One short call per spoken sentence, with fixed, cached instructions. It can be limited to sentences the offline engine cannot parse, or moved to a smaller, cheaper Claude model.</td><td>The app falls back automatically to the built-in offline rule engine, so booking keeps working. AI output is always re-checked against the hospital directory.</td></tr>
+    <tr><td><b>Hospital scheduling system</b> (simulated today; real: FHIR, ABDM or a vendor API)</td><td>Live doctor schedules, slot holds, bookings and verification</td><td>Integration effort per hospital. A standard adapter is reused across hospitals on the same system.</td><td>Design rule: no live check means no confirmation. The patient is told to try again or call the hospital, never given a false booking.</td></tr>
+    <tr><td><b>SMS / WhatsApp</b></td><td>Sends the booking slip to the patient and family</td><td>Free today through the phone's own share links. Paid per message once sent automatically through a provider.</td><td>The slip stays on screen with the booking ID, and anyone can verify it on the verification page.</td></tr>
+    <tr><td><b>Hosting and frameworks</b> (Node.js, Next.js, React, Express)</td><td>Runs the app and API</td><td>Open source and runs on any cloud, including Indian data centres.</td><td>No vendor lock-in. It can be moved to another host.</td></tr>
+  </table>
+  <div class="foot"><span>Whisper Healthcare</span><span>7</span></div>
+</section>
+
+<!-- 8. Launch plan -->
+<section class="slide">
+  <p class="kicker">Launch plan</p>
+  <h1>Start with one hospital partner in one city, then grow language by language</h1>
+  <div class="cols">
+    <div>
+      <div class="phase"><h2>Step 1: Get ready</h2><p>Native speakers review every reply and keyword list. Add consent and privacy handling under the Digital Personal Data Protection Act, 2023. Replace browser speech with Indian speech models.</p></div>
+      <div class="phase"><h2>Step 2: Pilot (first 3 months)</h2><p>Partner with one hospital chain or diagnostic network in one city with two main languages, for example Kolkata (Bengali and Hindi). Connect to its real scheduling system and train reception staff on the verification page.</p></div>
+      <div class="phase"><h2>Step 3: Expand</h2><p>Add more hospitals in the same city, then move region by region: Chennai (Tamil), Hyderabad (Telugu), Pune (Marathi), Bengaluru (Kannada) and so on. Connect to ABDM so any registered facility can join.</p></div>
+    </div>
+    <div>
+      <div class="box">
+        <h2>How we reach the first users</h2>
+        <ul>
+          <li><b>Where patients already are:</b> QR codes at reception and in waiting areas, and links on prescriptions, lab reports and the hospital's own SMS and WhatsApp messages.</li>
+          <li><b>Built-in word of mouth:</b> every booking slip shared on WhatsApp shows relatives how the app works.</li>
+          <li><b>Helpers for first-time users:</b> community health workers (ASHAs), pharmacies, elder-care groups and NGOs.</li>
+          <li><b>Later:</b> a phone-call voice line for people with basic feature phones.</li>
+        </ul>
+      </div>
+      <p class="small" style="margin-top:10pt">The pilot succeeds if most bookings finish by voice alone, the median booking takes under 60 seconds, reception calls go down, and false confirmations stay at zero.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Whisper Healthcare</span><span>8</span></div>
+</section>
+
+<!-- 9. Business model and next steps -->
+<section class="slide">
+  <p class="kicker">Business model and next steps</p>
+  <h1>Free for patients, paid for by the hospitals it saves time for</h1>
+  <div class="cols3">
+    <div class="box">
+      <h2>How we earn</h2>
+      <ul>
+        <li>Monthly subscription per hospital branch or diagnostic centre</li>
+        <li>Or a small fee per completed booking</li>
+        <li>Always free for patients</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h2>What we measure</h2>
+      <ul>
+        <li>Voice-only completion rate</li>
+        <li>Median time to a confirmed booking</li>
+        <li>Share of bookings under 60 seconds</li>
+        <li>False confirmations (target: zero)</li>
+        <li>Reception call volume and no-shows</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h2>Next 6 months</h2>
+      <ul>
+        <li>Sign the first hospital or diagnostic partner</li>
+        <li>Connect to a real scheduling system</li>
+        <li>Move to Indian speech models</li>
+        <li>Native-speaker review of all 11 languages</li>
+        <li>Automatic SMS and WhatsApp confirmations</li>
+      </ul>
+    </div>
+  </div>
+  <p class="quote" style="margin-top:22pt">Whisper Healthcare lets any patient in India book the right doctor, at the right branch, at a slot that is really free, just by speaking.</p>
+  <div class="foot"><span>Whisper Healthcare</span><span>9</span></div>
+</section>
+
+</body>
+</html>
